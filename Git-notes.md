@@ -2,7 +2,7 @@
 git push -u origin master
 
 ### To push the web content up to the gh-pages
-git subtree push --prefix _book origin gh-pages
+git subtree push --prefix  _book origin gh-pages
 
 ### To force push to the gh-pages, disable branch protection on github 
 ### for that branch (via settings >> branches) then type:
