@@ -1,2 +1,3 @@
 - [x] Fix the mapping units in the interpolation tutorial's variance map per a reader's comment (via personal communications)
 - [ ] When covering Poisson point process models in both lecture sections (11.2.3 and 12.5) and R tutorials, I jump back and forth between Walmart point patterns and Starbucks point patterns. I need to stick with a single example all the way through.
+- [ ] Adopt sf (simple features) ecosystem wherever possible in the Appendix.
