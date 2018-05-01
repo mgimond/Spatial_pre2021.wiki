@@ -2,3 +2,4 @@
 - [ ] When covering Poisson point process models in both lecture sections (11.2.3 and 12.5) and R tutorials, I jump back and forth between Walmart point patterns and Starbucks point patterns. I need to stick with a single example all the way through.
 - [ ] Adopt sf (simple features) ecosystem wherever possible in the Appendix.
 - [ ] Need to mention (and show an example) that to compare two PPMs, the null model must be a sub-model of the alternative if using the LRT to compare the two, e.g. M1 <- ppm(p.km ~ pop.km); M2 <- ppm(p.km ~ pop.km + wat.km); anova(M1,M2, test="LRT")
+- [ ] Fix erroneous statement in the appendix whereby I state that spatstat::density.ppp adopts a gaussian kernel function when in fact it adopts an isotropic function.
